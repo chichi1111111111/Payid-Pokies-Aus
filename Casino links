@@ -1,0 +1,644 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Top PayID Pokies in Australia - Fast, secure deposits. Play now with instant PayID!" />
+  <title>PayID Pokies Australia | Fast Deposit Casinos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Rajdhani:wght@600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0a001f;
+      color: #e0b3ff;
+      font-family: 'Rajdhani', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(138, 43, 226, 0.3);
+      pointer-events: none;
+      animation: float 6s infinite ease-in-out;
+      filter: blur(1px);
+      box-shadow: 0 0 20px rgba(138, 43, 226, 0.8), inset 0 0 15px rgba(255, 105, 180, 0.4);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) scale(1); opacity: 0.6; }
+      50% { transform: translateY(-30px) scale(1.1); opacity: 1; }
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 3.5rem;
+      background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 30px rgba(255, 0, 255, 0.8);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 20px #ff00ff; }
+      to { text-shadow: 0 0 40px #00ffff, 0 0 60px #ff00ff; }
+    }
+
+    p.subtitle {
+      margin-top: 1rem;
+      font-size: 1.3rem;
+      color: #b19cd9;
+      text-shadow: 0 0 10px rgba(138, 43, 226, 0.5);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .casino-card {
+      background: rgba(30, 0, 60, 0.7);
+      border: 2px solid transparent;
+      border-radius: 16px;
+      padding: 1.5rem;
+      text-align: center;
+      transition: all 0.4s ease;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgba(138, 43, 226, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .casino-card::before {
+      content: '';
+      position: absolute;
+      top: -2px; left: -2px; right: -2px; bottom: -2px;
+      background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff);
+      border-radius: 18px;
+      z-index: -1;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .casino-card:hover::before {
+      opacity: 1;
+    }
+
+    .casino-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 20px 40px rgba(138, 43, 226, 0.5);
+      border-color: #ff00ff;
+    }
+
+    .casino-card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid #ff69b4;
+      margin-bottom: 1rem;
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+    }
+
+    .casino-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+      color: #00ffff;
+      text-shadow: 0 0 10px #00ffff;
+    }
+
+    .casino-card p {
+      font-size: 0.95rem;
+      color: #d8bfd8;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #ff00ff, #00ffff);
+      color: white;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: all 0.3s;
+      box-shadow: 0 0 20px rgba(255, 0, 255, 0.6);
+      position: relative;
+      overflow: hidden;
+      text-shadow: 0 0 10px rgba(138, 43, 226, 0.8);
+    }
+
+    .btn::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 0; height: 0;
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: width 0.6s, height 0.6s;
+    }
+
+    .btn:hover::after {
+      width: 300px;
+      height: 300px;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.8), 0 0 20px rgba(138, 43, 226, 0.8);
+      animation: bubble-glow 1s infinite alternate;
+    }
+
+    @keyframes bubble-glow {
+      from { text-shadow: 0 0 10px #ff00ff; }
+      to { text-shadow: 0 0 20px #00ffff, 0 0 30px #ff00ff; }
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #800080;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.5rem; }
+      .container { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PAYID POKIES</h1>
+    <p class="subtitle">Instant Deposits • Top Australian Casinos • Play Now with PayID</p>
+  </header>
+
+  <div class="container" id="casinoContainer"></div>
+
+  <footer>
+    <p>🔒 Secure & Licensed | 18+ Only | Play Responsibly | @KAPOKISSA</p>
+  </footer>
+
+  <script>
+    // === CONFIGURE YOUR CASINO LINKS HERE ===
+    const links = [
+      {
+        name: "Candy96",
+        bonus: "Welcome Bonus Available",
+        url: "https://candy96.com/RF251191010",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=C96"
+      },
+      {
+        name: "Lux96",
+        bonus: "Welcome Bonus Available",
+        url: "https://lux96.com/RF363851005",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=L96"
+      },
+      {
+        name: "Bizzo88",
+        bonus: "Welcome Bonus Available",
+        url: "https://bizzo88.com/RF318282267",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=B88"
+      },
+      {
+        name: "Stake88au",
+        bonus: "Welcome Bonus Available",
+        url: "https://stake88au.com/RF3A9779037",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=S88"
+      },
+      {
+        name: "Kazzo88",
+        bonus: "Welcome Bonus Available",
+        url: "https://kazzo88.com/RF3A3300612",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=K88"
+      },
+      {
+        name: "Rcrown88",
+        bonus: "Welcome Bonus Available",
+        url: "https://rcrown88.com/RF267831157",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=RC88"
+      },
+      {
+        name: "Ozreel88",
+        bonus: "Welcome Bonus Available",
+        url: "https://ozreel88.com/RF3A330A776",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=OR88"
+      },
+      {
+        name: "Onya88",
+        bonus: "Welcome Bonus Available",
+        url: "https://onya88.com/RF3A3305998",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=O88"
+      },
+      {
+        name: "V2plus",
+        bonus: "Welcome Bonus Available",
+        url: "https://v2plus.me/RF350590656",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=V2"
+      },
+      {
+        name: "Tt-win",
+        bonus: "Welcome Bonus Available",
+        url: "https://tt-win.com/RF320102A8A",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=TT"
+      },
+      {
+        name: "Skycity88au",
+        bonus: "Welcome Bonus Available",
+        url: "https://skycity88au.com/RF359A108A5",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=SC88"
+      },
+      {
+        name: "Ioi6",
+        bonus: "Welcome Bonus Available",
+        url: "https://ioi6.com/RF212858007",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=IOI"
+      },
+      {
+        name: "Gtbet9",
+        bonus: "Welcome Bonus Available",
+        url: "https://gtbet9.com/RF273683033",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=GT9"
+      },
+      {
+        name: "Glbet9",
+        bonus: "Welcome Bonus Available",
+        url: "https://glbet9.com/RF221768A01",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=GL9"
+      },
+      {
+        name: "Dinkydidolla",
+        bonus: "Welcome Bonus Available",
+        url: "https://dinkydidolla.com/RF356527259",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=DD"
+      },
+      {
+        name: "Champion9",
+        bonus: "Welcome Bonus Available",
+        url: "https://champion9.com/RF230162663",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=C9"
+      },
+      {
+        name: "Ausbet88",
+        bonus: "Welcome Bonus Available",
+        url: "https://ausbet88.com/RF19102531A",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=AB88"
+      },
+      {
+        name: "Eebet9",
+        bonus: "Welcome Bonus Available",
+        url: "https://eebet9.com/RF22300662A",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=EE9"
+      },
+      {
+        name: "Oz996",
+        bonus: "Welcome Bonus Available",
+        url: "https://oz996.com/RF289277362",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=O996"
+      },
+      {
+        name: "Aceaud",
+        bonus: "Welcome Bonus Available",
+        url: "https://aceaud.com/AceAud259061868",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=AA"
+      },
+      {
+        name: "Win2aud",
+        bonus: "Welcome Bonus Available",
+        url: "https://win2aud.com/Win2Aud291A95656",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=W2A"
+      },
+      {
+        name: "Eclbetau",
+        bonus: "Welcome Bonus Available",
+        url: "https://eclbetau.com/EclBetAu259787A65",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=EB"
+      },
+      {
+        name: "Corona9",
+        bonus: "Welcome Bonus Available",
+        url: "https://corona9.net/RF32381662A",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=C9"
+      },
+      {
+        name: "Winaud",
+        bonus: "Welcome Bonus Available",
+        url: "https://winaud.vip/Affiliate260857A7A",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=WA"
+      },
+      {
+        name: "Ezaud",
+        bonus: "Welcome Bonus Available",
+        url: "https://ezaud.com/EzAud260858759",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=EZ"
+      },
+      {
+        name: "Aussieqq",
+        bonus: "Welcome Bonus Available",
+        url: "https://aussieqq.com/RF1A860A17",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=AQ"
+      },
+      {
+        name: "Megaclub9",
+        bonus: "Welcome Bonus Available",
+        url: "https://megaclub9.com/RF19537A16",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=MC9"
+      },
+      {
+        name: "Vpower365",
+        bonus: "Welcome Bonus Available",
+        url: "https://vpower365.com/RF115A6180",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=VP"
+      },
+      {
+        name: "Imperium88",
+        bonus: "Welcome Bonus Available",
+        url: "https://imperium88.com/RF115A5819",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=I88"
+      },
+      {
+        name: "Ilovejili",
+        bonus: "Welcome Bonus Available",
+        url: "https://ilovejili.net/RF290A7212A",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=IJ"
+      },
+      {
+        name: "28mars",
+        bonus: "Welcome Bonus Available",
+        url: "https://28mars.net/RF257398905",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=28M"
+      },
+      {
+        name: "Woohoo9",
+        bonus: "Welcome Bonus Available",
+        url: "https://woohoo9.com/RF257653978",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=WH9"
+      },
+      {
+        name: "Aussiebt",
+        bonus: "Welcome Bonus Available",
+        url: "https://aussiebt.net/RF259261369",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=AB"
+      },
+      {
+        name: "Winstreak9",
+        bonus: "Welcome Bonus Available",
+        url: "https://winstreak9.net/RF25613621A",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=WS9"
+      },
+      {
+        name: "Nelspin",
+        bonus: "Welcome Bonus Available",
+        url: "https://nelspin.com/RF2675755A3",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=NS"
+      },
+      {
+        name: "Slotmeth",
+        bonus: "Welcome Bonus Available",
+        url: "https://slotmeth.com/RF2509A7970",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=SM"
+      },
+      {
+        name: "Crownaud",
+        bonus: "Welcome Bonus Available",
+        url: "https://crownaud.com/RF320121782",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=CA"
+      },
+      {
+        name: "Heypokies",
+        bonus: "Welcome Bonus Available",
+        url: "https://heypokies.com/RF363855116",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=HP"
+      },
+      {
+        name: "Ff29",
+        bonus: "Welcome Bonus Available",
+        url: "https://ff29.co/RF356A835A0",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=FF29"
+      },
+      {
+        name: "Super96aus",
+        bonus: "Welcome Bonus Available",
+        url: "https://super96aus.com/RF22828A25",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=S96"
+      },
+      {
+        name: "Spin2u",
+        bonus: "Welcome Bonus Available",
+        url: "https://spin2u.com/RF3211A082A",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=S2U"
+      },
+      {
+        name: "Hb88aus",
+        bonus: "Welcome Bonus Available",
+        url: "https://hb88aus.com/RF2776A1A95",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=HB88"
+      },
+      {
+        name: "Ff96au",
+        bonus: "Welcome Bonus Available",
+        url: "https://ff96au.com/RF2285670A7",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=FF96"
+      },
+      {
+        name: "Ii89",
+        bonus: "Welcome Bonus Available",
+        url: "https://ii89.com/RF29967978A",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=II89"
+      },
+      {
+        name: "Okwin33",
+        bonus: "Welcome Bonus Available",
+        url: "https://okwin33.com/RF228281968",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=OW33"
+      },
+      {
+        name: "Aus789",
+        bonus: "Welcome Bonus Available",
+        url: "https://aus789.com/RF299679809",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=A789"
+      },
+      {
+        name: "Ufc66",
+        bonus: "Welcome Bonus Available",
+        url: "https://ufc66.com/RF277613973",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=U66"
+      },
+      {
+        name: "Okbet789",
+        bonus: "Welcome Bonus Available",
+        url: "https://okbet789.net/RF290118761",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=OB789"
+      },
+      {
+        name: "Stake96",
+        bonus: "Welcome Bonus Available",
+        url: "https://stake96.com/RF31A19A588",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=S96"
+      },
+      {
+        name: "Spinza96",
+        bonus: "Welcome Bonus Available",
+        url: "https://spinza96.com/RF3A9151821",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=SZ96"
+      },
+      {
+        name: "Netplay77",
+        bonus: "Welcome Bonus Available",
+        url: "https://netplay77.com/RF32880AAA1",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=NP77"
+      },
+      {
+        name: "93spin",
+        bonus: "Welcome Bonus Available",
+        url: "https://93spin.co/RF328800929",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=93S"
+      },
+      {
+        name: "93pokies",
+        bonus: "Welcome Bonus Available",
+        url: "https://93pokies.com/RF338A683A3",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=93P"
+      },
+      {
+        name: "Panda95au",
+        bonus: "Welcome Bonus Available",
+        url: "https://panda95au.com/RF296132916",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=P95"
+      },
+      {
+        name: "Won96",
+        bonus: "Welcome Bonus Available",
+        url: "https://won96.net/LUCKYNUM217311A36",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=W96"
+      },
+      {
+        name: "Ecl9",
+        bonus: "Welcome Bonus Available",
+        url: "https://ecl9.com/RF263580665",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=E9"
+      },
+      {
+        name: "Sure66",
+        bonus: "Welcome Bonus Available",
+        url: "https://sure66.com/FORTUNE2A139A339",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=S66"
+      },
+      {
+        name: "Won66au",
+        bonus: "Welcome Bonus Available",
+        url: "https://aff.won66au.com/en-au/register?aff=a283e6dd19&signup=1",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=W66"
+      },
+      {
+        name: "Play99au",
+        bonus: "Welcome Bonus Available",
+        url: "https://play99au.com/RFZ3950A3A",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=P99"
+      },
+      {
+        name: "H4winaus",
+        bonus: "Welcome Bonus Available",
+        url: "https://h4winaus.com/RF26722691A",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=H4W"
+      },
+      {
+        name: "Bizza88",
+        bonus: "Welcome Bonus Available",
+        url: "https://bizza88.com/RF318282267",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=BZ88"
+      },
+      {
+        name: "Won66au",
+        bonus: "Welcome Bonus Available",
+        url: "https://won66au.com/en-au/register?ref=WONBD7D7",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=W66"
+      },
+      {
+        name: "Ecl9",
+        bonus: "Welcome Bonus Available",
+        url: "https://ecl9.com/RF263580645",
+        logo: "https://via.placeholder.com/80/00FFFF/000000?text=E9"
+      },
+      {
+        name: "Imperium88",
+        bonus: "Welcome Bonus Available",
+        url: "https://imperium88.com/RF1A861651",
+        logo: "https://via.placeholder.com/80/FFD700/000000?text=I88"
+      },
+      {
+        name: "Ves88",
+        bonus: "Welcome Bonus Available",
+        url: "https://ves88.com/RF255971890",
+        logo: "https://via.placeholder.com/80/FF4500/FFFFFF?text=V88"
+      },
+      {
+        name: "Fortunex99",
+        bonus: "Welcome Bonus Available",
+        url: "https://fortunex99.com/RF231081182",
+        logo: "https://via.placeholder.com/80/32CD32/FFFFFF?text=F99"
+      },
+      {
+        name: "Trustdice",
+        bonus: "Welcome Bonus Available",
+        url: "https://trustdice.win/faucet/?ref=u_chichi83",
+        logo: "https://via.placeholder.com/80/FF69B4/FFFFFF?text=TD"
+      }
+    ];
+    // =======================================
+
+    const container = document.getElementById('casinoContainer');
+
+    links.forEach(casino => {
+      const card = document.createElement('div');
+      card.className = 'casino-card';
+
+      card.innerHTML = `
+        <img src="${casino.logo}" alt="${casino.name} logo">
+        <h3>${casino.name}</h3>
+        <p>${casino.bonus}</p>
+        <a href="${casino.url}" target="_blank" class="btn">PLAY NOW</a>
+      `;
+
+      container.appendChild(card);
+    });
+
+    // Generate floating neon bubbles
+    function createBubble() {
+      const bubble = document.createElement('div');
+      bubble.className = 'bubble';
+      const size = Math.random() * 100 + 50;
+      bubble.style.width = `${size}px`;
+      bubble.style.height = `${size}px`;
+      bubble.style.left = `${Math.random() * 100}vw`;
+      bubble.style.top = `${Math.random() * 100}vh`;
+      bubble.style.animationDuration = `${Math.random() * 8 + 5}s`;
+      bubble.style.
