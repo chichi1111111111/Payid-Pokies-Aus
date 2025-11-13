@@ -1,9 +1,0 @@
-{
-  "name": "payid-pokies",
-  "version": "1.0.0",
-  "description": "Static neon casino links page",
-  "private": true,
-  "scripts": {
-    "build": "echo 'No build required for static site' && exit 0"
-  }
-}
